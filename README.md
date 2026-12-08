@@ -12,8 +12,8 @@ I use this repository to keep my solutions organized, track my progress, and bui
 |---|---:|
 | 🟢 Easy | 20 |
 | 🟡 Medium | 15 |
-| 🔴 Hard | 1 |
-| **Total** | **36** |
+| 🔴 Hard | 2 |
+| **Total** | **37** |
 
 <!-- LEETCODE_PROGRESS_END -->
 
@@ -61,6 +61,7 @@ I use this repository to keep my solutions organized, track my progress, and bui
 | 75 | Sort Colors | Medium | DSA | [Python](./75-sort-colors/sort-colors.py) |
 | 81 | Search in Rotated Sorted Array II | Medium | Arrays | [Python](./81-search-in-rotated-sorted-array-ii/search-in-rotated-sorted-array-ii.py) |
 | 153 | Find Minimum in Rotated Sorted Array | Medium | Arrays | [Python](./153-find-minimum-in-rotated-sorted-array/find-minimum-in-rotated-sorted-array.py) |
+| 154 | Find Minimum in Rotated Sorted Array II | Hard | Arrays | [Python](./154-find-minimum-in-rotated-sorted-array-ii/find-minimum-in-rotated-sorted-array-ii.py) |
 | 162 | Find Peak Element | Medium | DSA | [Python](./162-find-peak-element/find-peak-element.py) |
 | 167 | Two Sum II - Input Array Is Sorted | Medium | Two Pointers | [Python](./167-two-sum-ii-input-array-is-sorted/two-sum-ii-input-array-is-sorted.py) |
 | 169 | Majority Element | Easy | Hashing | [Python](./169-majority-element/majority-element.py) |
