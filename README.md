@@ -10,10 +10,10 @@ I use this repository to keep my solutions organized, track my progress, and bui
 
 | Difficulty | Solved |
 |---|---:|
-| 🟢 Easy | 21 |
+| 🟢 Easy | 22 |
 | 🟡 Medium | 15 |
 | 🔴 Hard | 2 |
-| **Total** | **38** |
+| **Total** | **39** |
 
 <!-- LEETCODE_PROGRESS_END -->
 
@@ -60,6 +60,7 @@ I use this repository to keep my solutions organized, track my progress, and bui
 | 74 | Search a 2D Matrix | Medium | DSA | [Python](./74-search-a-2d-matrix/search-a-2d-matrix.py) |
 | 75 | Sort Colors | Medium | DSA | [Python](./75-sort-colors/sort-colors.py) |
 | 81 | Search in Rotated Sorted Array II | Medium | Arrays | [Python](./81-search-in-rotated-sorted-array-ii/search-in-rotated-sorted-array-ii.py) |
+| 125 | Valid Palindrome | Easy | DSA | [Python](./125-valid-palindrome/valid-palindrome.py) |
 | 153 | Find Minimum in Rotated Sorted Array | Medium | Arrays | [Python](./153-find-minimum-in-rotated-sorted-array/find-minimum-in-rotated-sorted-array.py) |
 | 154 | Find Minimum in Rotated Sorted Array II | Hard | Arrays | [Python](./154-find-minimum-in-rotated-sorted-array-ii/find-minimum-in-rotated-sorted-array-ii.py) |
 | 162 | Find Peak Element | Medium | DSA | [Python](./162-find-peak-element/find-peak-element.py) |
