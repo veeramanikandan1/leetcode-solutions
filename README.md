@@ -10,10 +10,10 @@ I use this repository to keep my solutions organized, track my progress, and bui
 
 | Difficulty | Solved |
 |---|---:|
-| 🟢 Easy | 22 |
+| 🟢 Easy | 23 |
 | 🟡 Medium | 15 |
 | 🔴 Hard | 2 |
-| **Total** | **39** |
+| **Total** | **40** |
 
 <!-- LEETCODE_PROGRESS_END -->
 
@@ -69,6 +69,7 @@ I use this repository to keep my solutions organized, track my progress, and bui
 | 242 | Valid Anagram | Easy | Strings | [Python](./242-valid-anagram/valid-anagram.py) |
 | 283 | Move Zeroes | Easy | Two Pointers | [Python](./283-move-zeroes/move-zeroes.py) |
 | 349 | Intersection of Two Arrays | Easy | Arrays | [Python](./349-intersection-of-two-arrays/intersection-of-two-arrays.py) |
+| 680 | Valid Palindrome II | Easy | DSA | [Python](./680-valid-palindrome-ii/valid-palindrome-ii.py) |
 | 792 | Binary Search | Easy | Binary Search | [Python](./792-binary-search/binary-search.py) |
 | 1019 | Squares of a Sorted Array | Easy | Two Pointers | [Python](./1019-squares-of-a-sorted-array/squares-of-a-sorted-array.py) |
 | 1421 | Find Numbers with Even Number of Digits | Easy | Arrays | [Python](./1421-find-numbers-with-even-number-of-digits/find-numbers-with-even-number-of-digits.py) |
