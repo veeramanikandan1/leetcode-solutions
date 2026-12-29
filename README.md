@@ -10,10 +10,10 @@ I use this repository to keep my solutions organized, track my progress, and bui
 
 | Difficulty | Solved |
 |---|---:|
-| 🟢 Easy | 23 |
+| 🟢 Easy | 24 |
 | 🟡 Medium | 15 |
 | 🔴 Hard | 2 |
-| **Total** | **40** |
+| **Total** | **41** |
 
 <!-- LEETCODE_PROGRESS_END -->
 
@@ -68,6 +68,7 @@ I use this repository to keep my solutions organized, track my progress, and bui
 | 169 | Majority Element | Easy | Hashing | [Python](./169-majority-element/majority-element.py) |
 | 242 | Valid Anagram | Easy | Strings | [Python](./242-valid-anagram/valid-anagram.py) |
 | 283 | Move Zeroes | Easy | Two Pointers | [Python](./283-move-zeroes/move-zeroes.py) |
+| 344 | Reverse String | Easy | Strings | [Python](./344-reverse-string/reverse-string.py) |
 | 349 | Intersection of Two Arrays | Easy | Arrays | [Python](./349-intersection-of-two-arrays/intersection-of-two-arrays.py) |
 | 680 | Valid Palindrome II | Easy | DSA | [Python](./680-valid-palindrome-ii/valid-palindrome-ii.py) |
 | 792 | Binary Search | Easy | Binary Search | [Python](./792-binary-search/binary-search.py) |
