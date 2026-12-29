@@ -1,8 +1,13 @@
 class Solution:
-    def removeDuplicates(self, nums: List[int]) -> int:
-        k=1
-        for i in range(1,len(nums)):
-            if nums[i]!=nums[i-1]:
-                nums[k]=nums[i]
-                k+=1
-        return k
+    def removeDuplicates(self, nums: list[int]) -> int:
+        left=0
+        right=1
+        while right<len(nums):
+            if nums[left]==nums[right] :
+                right+=1
+            else:
+                left+=1
+                nums[left]=nums[right]
+            
+                right+=1
+        return left+1
