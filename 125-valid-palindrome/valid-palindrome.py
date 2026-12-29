@@ -21,7 +21,7 @@ class Solution:
                 left+=1
                 right-=1
                 f=1
-                continue
+                
             
         if f==1:
             return True 
